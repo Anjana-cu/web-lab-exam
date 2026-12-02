@@ -1,0 +1,65 @@
+* nav a{
+    
+    align-content: space-between;
+    color: white;   
+    text-decoration: none;
+    text-align: center;
+    gap: 25px;
+
+}
+header{
+    background-color: rgb(1, 69, 129);
+    color:White;
+    text-decoration: none;
+    text-align: left;
+
+}
+nav{
+    display: flexbox;
+    align-content: space-between;
+    text-align: right;
+}
+
+footer{
+    background-color: rgb(1, 69, 129);
+    color:white;
+    text-align: center;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+form{
+    align-content: center;
+    
+   
+}
+
+#message{
+     width: 300px;
+    height: 250px;
+    background-color: aliceblue;
+    align-items: center;
+    align-content: center;
+}
+
+#connect{
+    
+    align-content: center;
+    background-color: aliceblue;
+}
+
+#index{
+    text-align: center;
+    height: 300px;
+    align-content: center;
+    background-color: aliceblue;
+    
+}
+#grid ul{
+    text-align: center;
+    list-style: none;
+}
+@media {
+       
+   
+}
